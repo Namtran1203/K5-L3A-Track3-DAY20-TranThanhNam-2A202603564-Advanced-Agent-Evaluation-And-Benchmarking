@@ -1,0 +1,1 @@
+Run 0 pass^1 was 43.00% and Run 3 reached 90.00%, a gap of +47.00 percentage points. The layer effects were Harness +24.00 pp (+51.1% of the gap), Simulator +7.00 pp (+14.9% of the gap), Model +16.00 pp (+34.0% of the gap). Harness had the largest absolute effect and fixing it is priority #1. The residual against the instructor reference (GV minus Run 3) was +0 passes (+0.00 pp).
