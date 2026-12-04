@@ -1,0 +1,8 @@
+# Keep byte-for-byte inputs stable on Windows as well as Unix.
+/agent_harness/** text eol=lf
+/benchmarks/** text eol=lf
+/slices/retail_dev_task_ids.json text eol=lf
+/slices/bfcl_fallback_task_ids.json text eol=lf
+/slices/reference_score.json text eol=lf
+/slices/SHA256SUMS text eol=lf
+/requirements.lock text eol=lf
